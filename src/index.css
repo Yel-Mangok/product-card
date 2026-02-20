@@ -114,4 +114,18 @@ FOOTER
     transform: scale(1.05);
 }
 
-index.css
+/* =====================
+RESPONSIVE
+===================== */
+@media (max-width: 400px) {
+    .product-footer {
+        flex-direction: column;
+        gap: 1.2rem;
+        align-items: flex-start;
+    }
+
+    .btn-add {
+        width: 100%;
+        text-align: center;
+    }
+}
